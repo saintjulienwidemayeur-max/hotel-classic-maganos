@@ -374,8 +374,6 @@ const fr = {
   "err.notFoundTitle": "Page introuvable",
   "err.notFoundBody": "Cette adresse n'existe pas.",
   "err.loading": "Chargement...",
-  "err.fatalTitle": "Service interrompu",
-  "err.fatalBody": "Toutes les opérations sont suspendues. Prévenez l'administrateur.",
 
   /* ---------------------------------------------------------- validation */
   "v.firstName": "Entrez le prénom",
@@ -751,8 +749,6 @@ const en: Record<MessageKey, string> = {
   "err.notFoundTitle": "Page not found",
   "err.notFoundBody": "That address does not exist.",
   "err.loading": "Loading...",
-  "err.fatalTitle": "Service interrupted",
-  "err.fatalBody": "All operations are suspended. Tell the administrator.",
 
   "v.firstName": "Enter the first name",
   "v.lastName": "Enter the last name",
