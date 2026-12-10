@@ -46,3 +46,10 @@ export const ROLE_KEYS: Record<StaffRole, MessageKey> = {
   admin: "role.admin",
   staff: "role.staff",
 };
+
+/**
+ * Kill switch: when true, every page is replaced by the halt screen
+ * (src/app/maintenance/page.tsx) and no operation can be done by anyone,
+ * admin included. Flip back to false (and push) to restore the app.
+ */
+export const OPERATIONS_HALTED = true;
