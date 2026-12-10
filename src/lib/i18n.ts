@@ -374,12 +374,8 @@ const fr = {
   "err.notFoundTitle": "Page introuvable",
   "err.notFoundBody": "Cette adresse n'existe pas.",
   "err.loading": "Chargement...",
-  "err.fatalCode": "Erreur 500",
   "err.fatalTitle": "Service interrompu",
-  "err.fatalBody": "Une erreur grave est survenue. Toutes les opérations sont suspendues pour protéger les données de l'hôtel.",
-  "err.fatalHalted": "N'enregistrez rien et ne fermez pas de séjour tant que ce message est affiché. Prévenez l'administrateur.",
-  "err.fatalRef": "Référence",
-  "err.fatalReload": "Recharger la page",
+  "err.fatalBody": "Toutes les opérations sont suspendues. Prévenez l'administrateur.",
 
   /* ---------------------------------------------------------- validation */
   "v.firstName": "Entrez le prénom",
@@ -755,12 +751,8 @@ const en: Record<MessageKey, string> = {
   "err.notFoundTitle": "Page not found",
   "err.notFoundBody": "That address does not exist.",
   "err.loading": "Loading...",
-  "err.fatalCode": "Error 500",
   "err.fatalTitle": "Service interrupted",
-  "err.fatalBody": "A serious error occurred. All operations are suspended to protect the hotel's data.",
-  "err.fatalHalted": "Do not save anything or check anyone out while this message is shown. Tell the administrator.",
-  "err.fatalRef": "Reference",
-  "err.fatalReload": "Reload the page",
+  "err.fatalBody": "All operations are suspended. Tell the administrator.",
 
   "v.firstName": "Enter the first name",
   "v.lastName": "Enter the last name",

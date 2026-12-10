@@ -11,7 +11,7 @@ export default function GlobalError({ error, reset }: { error: Error & { digest?
   return (
     <html lang="fr">
       <body>
-        <ServerError digest={error.digest} onRetry={reset} />
+        <ServerError onRetry={reset} />
       </body>
     </html>
   );
